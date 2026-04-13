@@ -1,0 +1,7 @@
+# Expo
+.expo/
+dist/
+web-build/
+
+# Assets (fonts need to be provided separately)
+assets/fonts/TanBuster.otf
